@@ -217,6 +217,9 @@ dialog.cv::backdrop { background: rgba(20, 24, 30, 0.55); }
   .cv-head { grid-template-columns: minmax(0, 1fr) auto; }
   .cv-head .avatar { display: none; }
 }
+@media (max-width: 480px) {
+  #products { scroll-margin-top: 146px; } /* Allow for the wrapped sticky navigation. */
+}
 
 /* Legal pages (/legal/*) */
 .legal .wrap { max-width: 720px; padding-block: 48px 64px; }

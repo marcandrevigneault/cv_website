@@ -181,6 +181,12 @@ export const products: Product[] = [
     description: 'A precision tuner that shows its real ± uncertainty, with a guided piano mode.',
     status: 'Coming soon to the App Store and Google Play',
   },
+  {
+    name: 'MRI Atlas',
+    icon: '/products/mri-atlas.svg',
+    description: 'Learn to plan scans and adjust image contrast in a browser-based MRI simulator.',
+    website: 'https://mriatlas.ca',
+  },
 ]
 
 export const publications = [
