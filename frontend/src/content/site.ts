@@ -90,7 +90,7 @@ export const team: TeamMember[] = [
     photo: '/team/marc-andre.jpg',
     name: 'Marc-André Vigneault',
     role: 'Lead engineer and administrator',
-    credentials: 'ing. · M.Sc. in Biophotonics',
+    credentials: 'Physics Engineer, M.Sc in Biophotonics',
     contact: company,
     summary:
       'Marc-André is a systems engineer who works across the full physics spectrum. He takes a system from requirements and simulation through software, electronics, optics and mechanical design, then into integration and verification of real hardware. He was a core systems engineer on the EarthDaily Earth-observation constellation at ABB Space & Defense, led two sounding-rocket payloads, and wrote PyTissueOptics, a GPU-accelerated Monte Carlo light simulator.',
@@ -147,7 +147,7 @@ export const team: TeamMember[] = [
     initials: 'MV',
     name: 'Mathieu Vigneault',
     role: 'Principal Technician',
-    specialties: ['Electrical engineering (CPI)', 'Plasma physics researcher'],
+    specialties: ['Electrical engineering', 'Plasma physics researcher'],
   },
 ]
 
