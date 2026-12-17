@@ -1,59 +1,127 @@
 'use client'
 
-import { useRef, useState } from 'react'
-import { company, type TeamMember } from '@/content/site'
+import { useEffect, useRef, useState } from 'react'
+import { company, type TeamCV, type TeamMember } from '@/content/site'
+
+function Avatar({ member }: { member: TeamMember }) {
+  if (!member.photo) return <span className="avatar" aria-hidden="true">{member.initials}</span>
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img className="avatar" src={member.photo} alt="" width={88} height={88} />
+}
+
+function Role({ member, showCompany = false }: { member: TeamMember; showCompany?: boolean }) {
+  return (
+    <>
+      <p className="role">{member.role}{showCompany && `, ${company.name}`}</p>
+      {member.credentials && <p className="credentials">{member.credentials}</p>}
+    </>
+  )
+}
+
+function ProfileButton({ member, onOpen }: { member: TeamMember; onOpen: (member: TeamMember) => void }) {
+  return (
+    <button
+      className="profile-button"
+      type="button"
+      aria-haspopup="dialog"
+      aria-label={member.photo ? `Enlarge photo of ${member.name}` : `View profile of ${member.name}`}
+      onClick={() => onOpen(member)}
+    >
+      <Avatar member={member} />
+      <svg aria-hidden="true" viewBox="0 0 20 20" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.6">
+        <circle cx="8" cy="8" r="5.5" />
+        <path d="m12 12 5.5 5.5M5 8h6M8 5v6" />
+      </svg>
+    </button>
+  )
+}
 
 export default function Team({ members }: { members: TeamMember[] }) {
   const dialogRef = useRef<HTMLDialogElement>(null)
-  const [open, setOpen] = useState<TeamMember | null>(null)
+  const profileRef = useRef<HTMLDialogElement>(null)
+  const [open, setOpen] = useState<TeamCV | null>(null)
+  const [profile, setProfile] = useState<TeamMember | null>(null)
 
-  const show = (m: TeamMember) => {
-    setOpen(m)
-    dialogRef.current?.showModal()
+  useEffect(() => {
+    if (open) dialogRef.current?.showModal()
+  }, [open])
+  useEffect(() => {
+    if (profile) profileRef.current?.showModal()
+  }, [profile])
+  // Reset on dismissal. The browser's delayed close event can arrive after a
+  // visitor has already opened the same profile again.
+  const close = () => {
+    dialogRef.current?.close()
+    setOpen(null)
   }
-  const close = () => dialogRef.current?.close()
+  const closeProfile = () => {
+    profileRef.current?.close()
+    setProfile(null)
+  }
 
   return (
     <>
       <ul className="team-list">
         {members.map((m) => (
-          <li key={m.id}>
-            <button type="button" className="person" aria-haspopup="dialog" onClick={() => show(m)}>
-              {m.photo ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img className="avatar" src={m.photo} alt="" width={56} height={56} />
-              ) : (
-                <span className="avatar" aria-hidden="true">{m.initials}</span>
-              )}
-              <span>
-                <b>{m.name}</b>
-                <span className="role">{m.role}</span>
-              </span>
-              <span className="open">View CV</span>
-            </button>
+          <li className="person" key={m.id}>
+            <ProfileButton member={m} onOpen={setProfile} />
+            <div>
+              <b>{m.name}</b>
+              <Role member={m} />
+            </div>
+            {'specialties' in m ? (
+              <ul className="specialties">
+                {m.specialties.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+            ) : (
+              <button type="button" className="open" aria-label={`View CV for ${m.name}`} aria-haspopup="dialog" onClick={() => setOpen(m)}>
+                View CV
+              </button>
+            )}
           </li>
         ))}
       </ul>
 
       <dialog
+        ref={profileRef}
+        className="profile-preview"
+        aria-labelledby="profile-name"
+        onCancel={closeProfile}
+        onClick={(e) => { if (e.target === e.currentTarget) closeProfile() }}
+      >
+        {profile && (
+          <div className="profile-in">
+            <div className="profile-head">
+              <div>
+                <h2 id="profile-name">{profile.name}</h2>
+                <Role member={profile} />
+              </div>
+              <button type="button" className="cv-close" onClick={closeProfile}>Close</button>
+            </div>
+            <Avatar member={profile} />
+            {'specialties' in profile && (
+              <ul className="specialties">
+                {profile.specialties.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+            )}
+          </div>
+        )}
+      </dialog>
+
+      <dialog
         ref={dialogRef}
         className="cv"
         aria-labelledby="cv-name"
-        onClose={() => setOpen(null)}
+        onCancel={close}
         onClick={(e) => { if (e.target === dialogRef.current) close() }}
       >
         {open && (
           <div className="cv-in">
             <div className="cv-head">
-              {open.photo ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img className="avatar" src={open.photo} alt="" width={56} height={56} />
-              ) : (
-                <span className="avatar" aria-hidden="true">{open.initials}</span>
-              )}
+              <ProfileButton member={open} onOpen={setProfile} />
               <div>
                 <h2 id="cv-name">{open.name}</h2>
-                <p>{open.role}, {company.name}</p>
+                <Role member={open} showCompany />
               </div>
               <button type="button" className="cv-close" onClick={close}>Close</button>
             </div>
@@ -80,9 +148,9 @@ export default function Team({ members }: { members: TeamMember[] }) {
               </ul>
             </div>
             <div className="cv-links">
-              <a href={`mailto:${company.email}`}>{company.email}</a>
-              <a href={company.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a href={company.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href={`mailto:${open.contact.email}`}>{open.contact.email}</a>
+              <a href={open.contact.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href={open.contact.github} target="_blank" rel="noopener noreferrer">GitHub</a>
               {open.cvPdf && <a href={open.cvPdf} target="_blank" rel="noopener noreferrer">Full CV (PDF)</a>}
             </div>
           </div>

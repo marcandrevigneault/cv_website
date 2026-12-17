@@ -113,33 +113,39 @@ img { max-width: 100%; display: block; }
 .desc { max-width: 64ch; margin-top: 8px; }
 .tags { font-size: 0.8em; color: var(--mut); margin-top: 10px; }
 
-.team-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.team-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 16px; }
 .person {
-  all: unset;
-  box-sizing: border-box;
-  cursor: pointer;
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 12px;
-  width: 100%;
-  height: 100%;
-  padding: 20px;
+  padding: clamp(14px, 2vw, 20px);
   border: 2px solid var(--ink);
   background: var(--wall);
 }
-.person:hover { border-color: var(--cobalt); }
-.person:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 3px; }
-.person b { display: block; font-size: 1.05em; }
+.person:has(.open:hover) { border-color: var(--cobalt); }
+.person b { display: block; font-size: 1.05em; text-wrap: balance; }
 .person .role { display: block; font-size: 0.9em; color: var(--mut); margin-top: 2px; }
-.person .open { margin-top: auto; font-size: 0.88em; font-weight: 600; color: var(--cobalt); }
+.person .credentials, .cv-head .credentials, .profile-head .credentials { margin-top: 4px; color: var(--ink); font-size: 0.9em; }
+.person .open { align-self: flex-start; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; margin-top: auto; font-size: 0.88em; font-weight: 600; color: var(--cobalt); }
+.person .open::after { position: absolute; inset: 0; content: ''; }
+.person .specialties { margin-top: auto; font-size: 0.9em; line-height: 1.45; }
+.person span.avatar { font-size: 1.55em; }
+.profile-button {
+  position: relative; z-index: 1; align-self: flex-start;
+  border: 0; padding: 0; border-radius: 50%; background: transparent;
+  font: inherit; cursor: zoom-in;
+}
+.profile-button:hover { outline: 2px solid var(--cobalt); outline-offset: 3px; }
+.profile-button svg { position: absolute; bottom: 0; right: 0; border-radius: 50%; background: var(--wall); color: var(--cobalt); padding: 3px; }
 .avatar {
-  width: 56px; height: 56px; border-radius: 50%;
+  width: 88px; height: 88px; border-radius: 50%;
   display: grid; place-items: center;
   background: var(--cobalt); color: var(--wall);
   font-weight: 600; font-size: 1.1em; letter-spacing: 0.02em;
 }
 img.avatar { object-fit: cover; }
-.person .avatar, .cv-head .avatar { width: 88px; height: 88px; }
+.cv-head .profile-button { align-self: center; }
 
 .svc-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .svc-list h3 { font-weight: 900; font-size: 1.05em; }
@@ -170,8 +176,8 @@ img.avatar { object-fit: cover; }
 .contact .links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.95em; }
 .contact a:focus-visible { outline-color: var(--wall); }
 
-/* CV pop-up */
-dialog.cv {
+/* Team dialogs */
+dialog.cv, dialog.profile-preview {
   background: var(--wall);
   color: var(--ink);
   border: 2px solid var(--ink);
@@ -181,7 +187,15 @@ dialog.cv {
   overflow: auto;
   font-size: 15.5px;
 }
-dialog.cv::backdrop { background: rgba(20, 24, 30, 0.55); }
+dialog.cv::backdrop, dialog.profile-preview::backdrop { background: rgba(20, 24, 30, 0.55); }
+dialog.profile-preview { width: min(524px, calc(100% - 32px)); }
+.profile-in { display: grid; gap: 20px; padding: 20px; }
+.profile-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.profile-head h2 { font-size: 1.2em; line-height: 1.25; }
+.profile-head p { font-size: 0.95em; color: var(--mut); }
+.profile-in img.avatar { width: 100%; height: auto; max-height: 66dvh; object-fit: contain; border-radius: 0; background: transparent; }
+.profile-in span.avatar { width: min(168px, 36vw); height: auto; aspect-ratio: 1; justify-self: center; font-size: clamp(2rem, 9vw, 3rem); }
+.profile-in .specialties { text-align: center; }
 .cv-in { padding: clamp(20px, 4vw, 36px); display: flex; flex-direction: column; gap: 26px; }
 .cv-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; }
 .cv-head h2 { font-size: 1.6em; line-height: 1.15; }
@@ -215,10 +229,10 @@ dialog.cv::backdrop { background: rgba(20, 24, 30, 0.55); }
   .cv-span { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cv-xp li { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .cv-head { grid-template-columns: minmax(0, 1fr) auto; }
-  .cv-head .avatar { display: none; }
+  .cv-head .profile-button { display: none; }
 }
 @media (max-width: 480px) {
-  #products { scroll-margin-top: 146px; } /* Allow for the wrapped sticky navigation. */
+  #team, #products { scroll-margin-top: 146px; } /* Allow for the wrapped sticky navigation. */
 }
 
 /* Legal pages (/legal/*) */
