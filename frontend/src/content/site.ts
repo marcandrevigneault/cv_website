@@ -4,9 +4,8 @@ export const company = {
   name: 'MVX Technologies Inc.',
   lede: 'Systems engineering across the full physics spectrum, from simulation software to flight hardware.',
   where: 'Engineering firm based in Quebec City, founded in 2025.',
-  email: 'marc-andre.vigneault@mvxtechnologies.com',
-  github: 'https://github.com/marcandrevigneault',
-  linkedin: 'https://www.linkedin.com/in/marc-andr%C3%A9-vigneault/',
+  email: 'info@mvxtechnologies.com',
+  github: 'https://github.com/MVX-Technologies-inc',
 }
 
 export interface WorkItem {
@@ -64,7 +63,12 @@ export const work: WorkItem[] = [
   },
 ]
 
-interface TeamIdentity {
+export interface SocialProfiles {
+  linkedin?: string
+  github?: string
+}
+
+interface TeamIdentity extends SocialProfiles {
   id: string
   initials: string
   photo?: string
@@ -77,7 +81,6 @@ export interface TeamCV extends TeamIdentity {
   summary: string
   span: { title: string; skills: string }[]
   experience: { when: string; title: string; description: string }[]
-  contact: Pick<typeof company, 'email' | 'linkedin' | 'github'>
   cvPdf?: string
 }
 
@@ -91,7 +94,8 @@ export const team: TeamMember[] = [
     name: 'Marc-André Vigneault',
     role: 'Lead engineer and administrator',
     credentials: 'Physics Engineer, M.Sc in Biophotonics',
-    contact: company,
+    linkedin: 'https://www.linkedin.com/in/marc-andr%C3%A9-vigneault/',
+    github: 'https://github.com/marcandrevigneault',
     summary:
       'Marc-André is a systems engineer who works across the full physics spectrum. He takes a system from requirements and simulation through software, electronics, optics and mechanical design, then into integration and verification of real hardware. He was a core systems engineer on the EarthDaily Earth-observation constellation at ABB Space & Defense, led two sounding-rocket payloads, and wrote PyTissueOptics, a GPU-accelerated Monte Carlo light simulator.',
     span: [
@@ -186,14 +190,14 @@ export const products: Product[] = [
   {
     name: 'Inukshuk',
     icon: '/products/inukshuk.png',
-    description: 'Offline trail navigation on official georeferenced PDF maps. Free, no account.',
+    description: 'Offline trail navigation on official georeferenced PDF maps.',
     appStore: 'https://apps.apple.com/ca/app/inukshuk/id6797629589',
     googlePlay: 'https://play.google.com/store/apps/details?id=com.inukshuk.app',
     website: 'https://inukshuk.mvxtechnologies.com',
   },
   {
     name: 'MRI Atlas',
-    icon: '/products/mri-atlas.svg',
+    icon: '/products/mri-atlas.svg?v=vermilion',
     description: 'Learn to plan scans and adjust image contrast in a browser-based MRI simulator.',
     website: 'https://mriatlas.ca',
   },

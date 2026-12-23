@@ -1,4 +1,5 @@
 import DoubleSlit from '@/components/DoubleSlit'
+import SocialLinks from '@/components/SocialLinks'
 import Team from '@/components/Team'
 import WaveFx from '@/components/WaveFx'
 import { company, products, publications, services, team, work } from '@/content/site'
@@ -127,10 +128,7 @@ export default function Home() {
           <div className="wrap">
             <h2>Have a hard physics problem?</h2>
             <a className="mail" href={`mailto:${company.email}`}>{company.email}</a>
-            <div className="links">
-              <a href={company.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-              <a href={company.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </div>
+            <SocialLinks name={company.name} github={company.github} />
           </div>
         </footer>
       </div>

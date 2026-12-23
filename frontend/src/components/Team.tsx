@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { company, type TeamCV, type TeamMember } from '@/content/site'
+import SocialLinks from '@/components/SocialLinks'
 
 function Avatar({ member }: { member: TeamMember }) {
   if (!member.photo) return <span className="avatar" aria-hidden="true">{member.initials}</span>
@@ -64,7 +65,10 @@ export default function Team({ members }: { members: TeamMember[] }) {
       <ul className="team-list">
         {members.map((m) => (
           <li className="person" key={m.id}>
-            <ProfileButton member={m} onOpen={setProfile} />
+            <div className="person-head">
+              <ProfileButton member={m} onOpen={setProfile} />
+              <SocialLinks name={m.name} linkedin={m.linkedin} github={m.github} />
+            </div>
             <div>
               <b>{m.name}</b>
               <Role member={m} />
@@ -99,6 +103,7 @@ export default function Team({ members }: { members: TeamMember[] }) {
               <button type="button" className="cv-close" onClick={closeProfile}>Close</button>
             </div>
             <Avatar member={profile} />
+            <SocialLinks name={profile.name} linkedin={profile.linkedin} github={profile.github} />
             {'specialties' in profile && (
               <ul className="specialties">
                 {profile.specialties.map((item) => <li key={item}>{item}</li>)}
@@ -148,9 +153,8 @@ export default function Team({ members }: { members: TeamMember[] }) {
               </ul>
             </div>
             <div className="cv-links">
-              <a href={`mailto:${open.contact.email}`}>{open.contact.email}</a>
-              <a href={open.contact.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a href={open.contact.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+              <SocialLinks name={open.name} linkedin={open.linkedin} github={open.github} />
+              <a href={`mailto:${company.email}`}>{company.email}</a>
               {open.cvPdf && <a href={open.cvPdf} target="_blank" rel="noopener noreferrer">Full CV (PDF)</a>}
             </div>
           </div>

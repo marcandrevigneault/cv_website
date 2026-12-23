@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 80 80">
-  <path fill="#edf2f6" d="M0 0h80v80H0z"/>
-  <g transform="translate(8 9)">
-    <path fill="#1850ce" d="M9.1 51a30 30 0 1 1 45.8 0h-8.6L44 43.19a17 17 0 1 0-24 0L17.7 51Z"/>
-    <path fill="#142848" d="M26.4 35h11.2L45 59H19Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="MRI Atlas">
+<title>MRI Atlas</title>
+<rect x="0" y="0" width="128" height="128" rx="0" fill="#F9F6EF"/>
+<g transform="translate(14 14) scale(1)">
+<path d="M19.728 87.25 A48 48 0 1 1 80.272 87.25 Q78.494 88.628 77.71 86.519 L71.779 70.563 Q71.113 68.77 72.334 67.299 A28.25 28.25 0 1 0 27.666 67.299 Q28.887 68.77 28.221 70.563 L22.29 86.519 Q21.506 88.628 19.728 87.25Z" fill="#162B3C"/>
+<path d="M42.3 52 Q43 50 46 50 H54 Q57 50 57.7 52 L72.5 92.4 A48 48 0 0 1 27.5 92.4Z" fill="#D74524"/>
+</g>
 </svg>
