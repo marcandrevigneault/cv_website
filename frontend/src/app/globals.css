@@ -248,3 +248,7 @@ dialog.profile-preview { width: min(524px, calc(100% - 32px)); }
 .legal h2 { font-size: 1.15em; margin: 32px 0 8px; }
 .legal p { line-height: 1.6; margin: 0 0 12px; }
 .legal .legal-date { opacity: 0.7; font-size: 0.9em; margin-bottom: 28px; }
+.legal ul, .legal ol { line-height: 1.6; margin: 0 0 12px; padding-left: 1.4em; }
+.legal ul { list-style: disc; }
+.legal ol { list-style: decimal; }
+.legal li { margin-bottom: 4px; }

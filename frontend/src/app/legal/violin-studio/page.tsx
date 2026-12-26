@@ -1,0 +1,75 @@
+import type { Metadata } from 'next'
+import Legal from '../Legal'
+
+export const metadata: Metadata = { title: 'Violin Studio privacy and account deletion — MVX Technologies Inc.' }
+
+export default function ViolinStudioPrivacy() {
+  return (
+    <Legal title="Violin Studio privacy" updated="25 December 2026">
+      <p>
+        Violin Studio is a violin practice app for iPhone, iPad and Android made by MVX Technologies Inc. (Quebec City,
+        Canada). This page explains what the app does with your information and how to delete your account.
+      </p>
+
+      <h2>Without an account</h2>
+      <p>
+        The app works fully without an account. Your practice journal, tempos, scores you write and files you attach
+        to pieces stay on your device, and nothing is sent to us.
+      </p>
+
+      <h2>The microphone</h2>
+      <p>
+        The tuner and live scale checking listen to your violin to work out which note you are playing. The sound is
+        analysed on your device while the microphone is on. It is never recorded, stored or sent anywhere.
+      </p>
+
+      <h2>With an account</h2>
+      <p>
+        An account is optional. It keeps your practice backed up and the same on all your devices. When you create
+        one, we store:
+      </p>
+      <ul>
+        <li>your email address and password (the password is stored only as a secure hash);</li>
+        <li>what the app saves as you practise: journal entries, tempos, progress, settings and the scores you write;</li>
+        <li>files you attach to pieces, such as sheet music PDFs, images or recordings.</li>
+      </ul>
+      <p>
+        This data is hosted by our database provider, Supabase, in Canada. It travels over encrypted connections, and
+        each account can only read its own data. We use it only to sync your practice between your devices.
+      </p>
+
+      <h2>What we don&apos;t do</h2>
+      <p>
+        Violin Studio has no ads, no analytics and no trackers. We do not sell, rent or share your information. Some
+        pieces show a recording from YouTube or Spotify: that player loads only when you open it, and that
+        service&apos;s own privacy policy applies to it.
+      </p>
+
+      <h2 id="delete-account">Deleting your account</h2>
+      <p>In the app:</p>
+      <ol>
+        <li>Open Settings.</li>
+        <li>Under Account, choose Delete account.</li>
+        <li>When it asks "Delete your account?", choose Delete account again.</li>
+      </ol>
+      <p>
+        If you no longer have the app, email{' '}
+        <a href="mailto:info@mvxtechnologies.com?subject=Delete%20my%20Violin%20Studio%20account">
+          info@mvxtechnologies.com
+        </a>{' '}
+        from the address you signed up with and ask us to delete your Violin Studio account. We delete it within 30
+        days and reply to confirm.
+      </p>
+      <p>
+        Deleting your account removes your email address, password, synced practice data and attached files from our
+        servers. We keep no copy. What is already on your device stays there until you remove the app.
+      </p>
+
+      <h2>Children</h2>
+      <p>Violin Studio is not directed at children under 13, and we do not knowingly collect their information.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the date above changes with it.</p>
+    </Legal>
+  )
+}
