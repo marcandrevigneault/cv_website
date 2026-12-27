@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>YouTube player</title>
+<style>html,body{margin:0;height:100%;background:#000}iframe{display:block;border:0;width:100%;height:100%}p{color:#ccc;font:15px system-ui;margin:1em}</style>
+</head>
+<body>
+<script>
+// Holds a YouTube player for Lutrin's apps. YouTube refuses to play (error 153) when the page
+// embedding it sends no address, which is always the case inside the iPhone and iPad apps
+// (their pages come from capacitor://localhost). This page has a real address, so the player works.
+// It only accepts an 11-character video id and a start time, and keeps nothing.
+(function(){
+  var q=new URLSearchParams(location.search),id=q.get('v')||'',start=parseInt(q.get('start')||'0',10);
+  if(!/^[A-Za-z0-9_-]{11}$/.test(id)){document.body.innerHTML='<p>No video.</p>';return;}
+  var src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0'+(start>0?'&start='+start:'');
+  var f=document.createElement('iframe');
+  f.src=src;f.title='YouTube video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+  document.body.appendChild(f);
+})();
+</script>
+</body>
+</html>
