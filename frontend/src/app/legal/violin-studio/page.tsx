@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: 'Violin Studio privacy and account de
 
 export default function ViolinStudioPrivacy() {
   return (
-    <Legal title="Violin Studio privacy" updated="26 December 2026">
+    <Legal title="Violin Studio privacy" updated="27 December 2026">
       <p>
         Violin Studio is a violin practice app for iPhone, iPad and Android made by MVX Technologies Inc. (Quebec City,
         Canada). This page explains what the app does with your information and how to delete your account.
@@ -35,7 +35,21 @@ export default function ViolinStudioPrivacy() {
       </ul>
       <p>
         This data is hosted by our database provider, Supabase, in Canada. It travels over encrypted connections, and
-        each account can only read its own data. We use it only to sync your practice between your devices.
+        each account can only read its own data and the bands it belongs to. We use it only to sync your practice
+        between your devices and to share what you add to a band with its members.
+      </p>
+
+      <h2>Bands</h2>
+      <p>
+        With an account, you can start a band or join one with the code a member shares with you. What you add to a
+        band is shared with that band&apos;s members, and only with them: songs and their details, shows and running
+        orders, who plays which part and how ready you are, your votes, and sheets (chords and lyrics you type, or PDFs
+        and photos you add). The other members see you by the name and initials the band uses for you. Your email
+        address is never shown to them.
+      </p>
+      <p>
+        When you leave a band, you stop seeing it, and what you added stays with the band so the others keep their
+        songs and sheets. Any member can remove a song, a sheet or a show.
       </p>
 
       <h2>Finding sheet music</h2>
@@ -76,7 +90,8 @@ export default function ViolinStudioPrivacy() {
       </p>
       <p>
         Deleting your account removes your email address, password, synced practice data and attached files from our
-        servers. We keep no copy. What is already on your device stays there until you remove the app.
+        servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
+        member removes it. What is already on your device stays there until you remove the app.
       </p>
 
       <h2>Children</h2>
