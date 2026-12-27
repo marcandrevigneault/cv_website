@@ -41,13 +41,13 @@ export default function ViolinStudioPrivacy() {
       <h2>Finding sheet music</h2>
       <p>
         When you search for sheet music in Repertoire, the words you type and the instrument you play are sent to our
-        server, which looks them up in IMSLP, the Internet Archive and the Mutopia Project. A search isn&apos;t linked
+        server, which looks them up in IMSLP, the Internet Archive, the Mutopia Project and The Session. A search isn&apos;t linked
         to you or your account. We keep each search and its results for up to six hours, so the same search is faster
         the next time, then delete them. Our hosting provider&apos;s request logs, which also contain the search, are
         deleted after a day.
       </p>
       <p>
-        When you add a score from the Internet Archive or the Mutopia Project, our server fetches the file from that
+        When you add a score from the Internet Archive, the Mutopia Project or The Session, our server fetches the file from that
         library and passes it straight to your device. Scores from IMSLP are downloaded on IMSLP&apos;s own site, where
         IMSLP&apos;s privacy policy applies.
       </p>
