@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
 import Legal from '../Legal'
 
-export const metadata: Metadata = { title: 'Violin Studio privacy and account deletion — MVX Technologies Inc.' }
+export const metadata: Metadata = { title: 'Lutrin privacy and account deletion — MVX Technologies Inc.' }
 
 export default function ViolinStudioPrivacy() {
   return (
-    <Legal title="Violin Studio privacy" updated="27 December 2026">
+    <Legal title="Lutrin privacy" updated="28 December 2026">
       <p>
-        Violin Studio is a violin practice app for iPhone, iPad and Android made by MVX Technologies Inc. (Quebec City,
-        Canada). This page explains what the app does with your information and how to delete your account.
+        Lutrin (called Violin Studio until December 2026) is a music practice and band app for iPhone, iPad and Android
+        made by MVX Technologies Inc. (Quebec City, Canada). This page explains what the app does with your information and how to delete your account.
       </p>
 
       <h2>Without an account</h2>
@@ -47,8 +47,8 @@ export default function ViolinStudioPrivacy() {
       <p>
         With an account, you can start a band or join one with the code a member shares with you. What you add to a
         band is shared with that band&apos;s members, and only with them: songs and their details, shows and running
-        orders, who plays which part and how ready you are, your votes, and sheets (chords and lyrics you type, or PDFs
-        and photos you add). The other members see you by the name and initials the band uses for you. Your email
+        orders, who plays which part and how ready you are, your votes, sheets (chords and lyrics you type or paste,
+        parts you write in the score maker, or PDFs and photos you add) and the link to each song&apos;s recording. The other members see you by the name and initials the band uses for you. Your email
         address is never shown to them.
       </p>
       <p>
@@ -70,9 +70,17 @@ export default function ViolinStudioPrivacy() {
         IMSLP&apos;s privacy policy applies.
       </p>
 
+      <h2>Finding a recording</h2>
+      <p>
+        When you look for a song&apos;s recording in Band, the words you type are sent to our server, which looks them up
+        in Apple Music, Deezer and YouTube. A search isn&apos;t linked to you or your account; we keep each one for up to
+        six hours, like sheet music searches, then delete it. Playing a 30-second preview streams it from Apple or Deezer,
+        and a YouTube or Spotify recording plays in that service&apos;s own player, where its privacy policy applies.
+      </p>
+
       <h2>What we don&apos;t do</h2>
       <p>
-        Violin Studio has no ads, no analytics and no trackers. We do not sell, rent or share your information. Some
+        Lutrin has no ads, no analytics and no trackers. We do not sell, rent or share your information. Some
         pieces show a recording from YouTube or Spotify: that player loads only when you open it, and that
         service&apos;s own privacy policy applies to it.
       </p>
@@ -89,7 +97,7 @@ export default function ViolinStudioPrivacy() {
         <a href="mailto:info@mvxtechnologies.com?subject=Delete%20my%20Violin%20Studio%20account">
           info@mvxtechnologies.com
         </a>{' '}
-        from the address you signed up with and ask us to delete your Violin Studio account. We delete it within 30
+        from the address you signed up with and ask us to delete your Lutrin account. We delete it within 30
         days and reply to confirm.
       </p>
       <p>
@@ -99,7 +107,7 @@ export default function ViolinStudioPrivacy() {
       </p>
 
       <h2>Children</h2>
-      <p>Violin Studio is not directed at children under 13, and we do not knowingly collect their information.</p>
+      <p>Lutrin is not directed at children under 13, and we do not knowingly collect their information.</p>
 
       <h2>Changes</h2>
       <p>If this policy changes, the date above changes with it.</p>
