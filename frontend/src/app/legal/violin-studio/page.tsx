@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: 'Violin Studio privacy and account de
 
 export default function ViolinStudioPrivacy() {
   return (
-    <Legal title="Violin Studio privacy" updated="25 December 2026">
+    <Legal title="Violin Studio privacy" updated="26 December 2026">
       <p>
         Violin Studio is a violin practice app for iPhone, iPad and Android made by MVX Technologies Inc. (Quebec City,
         Canada). This page explains what the app does with your information and how to delete your account.
@@ -14,7 +14,7 @@ export default function ViolinStudioPrivacy() {
       <h2>Without an account</h2>
       <p>
         The app works fully without an account. Your practice journal, tempos, scores you write and files you attach
-        to pieces stay on your device, and nothing is sent to us.
+        to pieces stay on your device. The only thing sent to us is a sheet-music search, if you make one (see below).
       </p>
 
       <h2>The microphone</h2>
@@ -36,6 +36,20 @@ export default function ViolinStudioPrivacy() {
       <p>
         This data is hosted by our database provider, Supabase, in Canada. It travels over encrypted connections, and
         each account can only read its own data. We use it only to sync your practice between your devices.
+      </p>
+
+      <h2>Finding sheet music</h2>
+      <p>
+        When you search for sheet music in Repertoire, the words you type and the instrument you play are sent to our
+        server, which looks them up in IMSLP, the Internet Archive and the Mutopia Project. A search isn&apos;t linked
+        to you or your account. We keep each search and its results for up to six hours, so the same search is faster
+        the next time, then delete them. Our hosting provider&apos;s request logs, which also contain the search, are
+        deleted after a day.
+      </p>
+      <p>
+        When you add a score from the Internet Archive or the Mutopia Project, our server fetches the file from that
+        library and passes it straight to your device. Scores from IMSLP are downloaded on IMSLP&apos;s own site, where
+        IMSLP&apos;s privacy policy applies.
       </p>
 
       <h2>What we don&apos;t do</h2>
