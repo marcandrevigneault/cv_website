@@ -29,7 +29,11 @@ export default function ViolinStudioPrivacy() {
         one, we store:
       </p>
       <ul>
-        <li>your email address and password (the password is stored only as a secure hash);</li>
+        <li>
+          your email address and password (the password is stored only as a secure hash), or, if you choose Continue
+          with Google, the email address, name and profile picture Google shares with us and your Google account ID
+          (we never see your Google password);
+        </li>
         <li>what the app saves as you practise: journal entries, tempos, progress, settings and the scores you write;</li>
         <li>files you attach to pieces, such as sheet music PDFs, images or recordings.</li>
       </ul>
@@ -89,7 +93,7 @@ export default function ViolinStudioPrivacy() {
         days and reply to confirm.
       </p>
       <p>
-        Deleting your account removes your email address, password, synced practice data and attached files from our
+        Deleting your account removes your email address, password or Google details, synced practice data and attached files from our
         servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
         member removes it. What is already on your device stays there until you remove the app.
       </p>
