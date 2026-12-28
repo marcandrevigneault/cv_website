@@ -78,6 +78,15 @@ export default function ViolinStudioPrivacy() {
         and a YouTube or Spotify recording plays in that service&apos;s own player, where its privacy policy applies.
       </p>
 
+      <h2>Finding chords</h2>
+      <p>
+        When you look for a song&apos;s chords in Band, the Lutrin app on your phone or tablet asks Ultimate Guitar,
+        Boîte à chansons, Chordie, GuitareTab and Cifra Club directly, the way a web browser would. Those sites receive
+        the words you type and your device&apos;s internet address, and their own privacy policies apply. These searches
+        don&apos;t go through our server and we don&apos;t keep them. A sheet you choose is saved with your band, like
+        chords you paste. Pages you open in the app&apos;s built-in browser come from those sites themselves.
+      </p>
+
       <h2>What we don&apos;t do</h2>
       <p>
         Lutrin has no ads, no analytics and no trackers. We do not sell, rent or share your information. Some
