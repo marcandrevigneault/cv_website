@@ -43,6 +43,26 @@ export default function ViolinStudioPrivacy() {
         between your devices and to share what you add to a band with its members.
       </p>
 
+      <h2>Subscription</h2>
+      <p>
+        Every account is free for its first 60 days (accounts that already existed when the subscription began
+        started their 60 days that day). After that, keeping the account costs CA$3.99 a month (or the App Store&apos;s
+        or Google Play&apos;s price where you live), paid through the App Store or Google Play. Apple or Google take the
+        payment: we never see your card or bank details. Everything the app does on your device stays free without an
+        account.
+      </p>
+      <p>
+        To confirm a subscription, the app sends us the purchase record Apple or Google gives it. We store which store
+        it came from, the product, its transaction or purchase identifier, when it renews or ends and whether it will
+        renew, with your account. Apple tells our server about renewals, cancellations and refunds; for Google Play
+        subscriptions our server asks Google.
+      </p>
+      <p>
+        When the free trial or a subscription ends, the app offers to download everything in your account to one file,
+        and your account and everything stored with it on our servers is deleted 30 days later, as described under
+        Deleting your account. What is on your device stays there.
+      </p>
+
       <h2>Bands</h2>
       <p>
         With an account, you can start a band or join one with the code a member shares with you. What you add to a
@@ -113,6 +133,10 @@ export default function ViolinStudioPrivacy() {
         Deleting your account removes your email address, password or Google details, synced practice data and attached files from our
         servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
         member removes it. What is already on your device stays there until you remove the app.
+      </p>
+      <p>
+        Deleting your account doesn&apos;t cancel a subscription: cancel it in your App Store or Google Play settings.
+        Accounts are also deleted 30 days after their free trial or subscription ends (see Subscription above).
       </p>
 
       <h2>Children</h2>
