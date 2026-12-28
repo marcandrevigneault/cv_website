@@ -39,8 +39,9 @@ export default function ViolinStudioPrivacy() {
       </ul>
       <p>
         This data is hosted by our database provider, Supabase, in Canada. It travels over encrypted connections, and
-        each account can only read its own data and the bands it belongs to. We use it only to sync your practice
-        between your devices and to share what you add to a band with its members.
+        each account can only read its own data, the bands it belongs to and its lessons. We use it only to sync your
+        practice between your devices, to share what you add to a band with its members, and to share lessons between a
+        teacher and a student who linked their accounts.
       </p>
 
       <h2>Subscription</h2>
@@ -74,6 +75,21 @@ export default function ViolinStudioPrivacy() {
       <p>
         When you leave a band, you stop seeing it, and what you added stays with the band so the others keep their
         songs and sheets. Any member can remove a song, a sheet or a show.
+      </p>
+
+      <h2>Lessons</h2>
+      <p>
+        With an account, a teacher and a student can link their accounts: the student enters the code their teacher
+        gives them. What Lessons holds is then shared between those two accounts, and only them: the name and instrument
+        each of you chose for Lessons; the exercises the teacher gives, with their notes, due dates and any score the
+        teacher writes for them; the teacher&apos;s note and next lesson; and, for each exercise, when the student opened
+        it, what the app counted while they practised it (such as complete scale runs, quiz rounds or lines read
+        through), whether they marked it done, and their comment. Your email address, journal, your own pieces, songs
+        and scores, and your bands are never shown to the other person.
+      </p>
+      <p>
+        Either of you can unlink at any time. That deletes the link&apos;s exercises, progress and comments for both of
+        you.
       </p>
 
       <h2>Finding sheet music</h2>
@@ -132,7 +148,8 @@ export default function ViolinStudioPrivacy() {
       <p>
         Deleting your account removes your email address, password or Google details, synced practice data and attached files from our
         servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
-        member removes it. What is already on your device stays there until you remove the app.
+        member removes it. Your links with teachers and students are deleted, with their exercises, progress and
+        comments. What is already on your device stays there until you remove the app.
       </p>
       <p>
         Deleting your account doesn&apos;t cancel a subscription: cancel it in your App Store or Google Play settings.
