@@ -107,6 +107,23 @@ export default function ViolinStudioPrivacy() {
         practice minutes for both of you, and the videos that were only on those exercises.
       </p>
 
+      <h2>Sharing</h2>
+      <p>
+        When you share a piece, song or score, Lutrin keeps a copy of it on our servers: its title, its artist or
+        composer, the song or score itself, or the piece&apos;s details and its file (a PDF or picture), with your
+        account ID. The link works for 30 days, or until you tap Stop sharing. Then the copy and its file are deleted.
+      </p>
+      <p>
+        Anyone with the link can see the title, the artist or composer and what kind of item it is, without signing
+        in. Only people who have the link can get the item itself, and only once signed in to Lutrin; they can then
+        add a copy to their own repertoire. Nobody can browse or search shared items. The link never shows your name
+        or email address.
+      </p>
+      <p>
+        We count how many times a link has been used to add a copy. That count is never shown to anyone. Deleting your
+        account deletes your shared links and their files.
+      </p>
+
       <h2>Finding sheet music</h2>
       <p>
         When you search for sheet music in Repertoire, the words you type and the instrument you play are sent to our
@@ -162,7 +179,7 @@ export default function ViolinStudioPrivacy() {
       </p>
       <p>
         Deleting your account removes your email address, password or Google or Apple details, synced practice data,
-        attached files and your lesson videos from our servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
+        attached files, your lesson videos and your shared links from our servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
         member removes it. Your links with teachers and students are deleted, with their exercises, progress,
         comments and practice minutes. What is already on your device stays there until you remove the app.
       </p>
