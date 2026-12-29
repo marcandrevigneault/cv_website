@@ -5,34 +5,33 @@ export const metadata: Metadata = { title: 'Lutrin privacy and account deletion 
 
 export default function ViolinStudioPrivacy() {
   return (
-    <Legal title="Lutrin privacy" updated="28 December 2026">
+    <Legal title="Lutrin privacy" updated="29 December 2026">
       <p>
         Lutrin (called Violin Studio until December 2026) is a music practice and band app for iPhone, iPad and Android
         made by MVX Technologies Inc. (Quebec City, Canada). This page explains what the app does with your information and how to delete your account.
       </p>
 
-      <h2>Without an account</h2>
-      <p>
-        The app works fully without an account. Your practice journal, tempos, scores you write and files you attach
-        to pieces stay on your device. The only thing sent to us is a sheet-music search, if you make one (see below).
-      </p>
 
       <h2>The microphone</h2>
       <p>
-        The tuner and live scale checking listen to your violin to work out which note you are playing. The sound is
-        analysed on your device while the microphone is on. It is never recorded, stored or sent anywhere.
+        The tuner and live scale checking listen to your instrument to work out which note you are playing. The sound
+        is analysed on your device while the microphone is on. It is never recorded, stored or sent anywhere. The only
+        time Lutrin records is when you choose Record a video in Lessons (see below): then the camera and microphone
+        record that video, and nothing else.
       </p>
 
-      <h2>With an account</h2>
+      <h2>Your account</h2>
       <p>
-        An account is optional. It keeps your practice backed up and the same on all your devices. When you create
-        one, we store:
+        Lutrin asks you to sign in when you first open it. Your account keeps your practice backed up and the same on
+        all your devices. When you create one, we store:
       </p>
       <ul>
         <li>
-          your email address and password (the password is stored only as a secure hash), or, if you choose Continue
-          with Google, the email address, name and profile picture Google shares with us and your Google account ID
-          (we never see your Google password);
+          your email address and password (the password is stored only as a secure hash); or, if you choose Continue
+          with Google, the email address, name and profile picture Google shares with us and your Google account ID; or,
+          if you choose Sign in with Apple, the email address Apple shares with us (your own, or a private relay address
+          if you choose to hide yours), your name the first time you sign in, and your Apple account ID. We never see
+          your Google or Apple password;
         </li>
         <li>what the app saves as you practise: journal entries, tempos, progress, settings and the scores you write;</li>
         <li>files you attach to pieces, such as sheet music PDFs, images or recordings.</li>
@@ -88,8 +87,24 @@ export default function ViolinStudioPrivacy() {
         and scores, and your bands are never shown to the other person.
       </p>
       <p>
-        Either of you can unlink at any time. That deletes the link&apos;s exercises, progress and comments for both of
-        you.
+        A teacher can also give a song as an exercise: the song&apos;s chords, words and recording link are then shared
+        with that student. And while a student has a teacher, the practice timer shares with that teacher how many
+        minutes the student practised each day and their daily goal. Without a teacher, those minutes stay in your own
+        account.
+      </p>
+      <p>
+        <strong>Videos.</strong> A teacher can add a video to an exercise, and a student can send one back: recorded in
+        the app (up to 3 minutes), chosen from your files (up to 50 MB), or a YouTube link. Video files are stored on
+        our own server in Quebec City, Canada, reached through Cloudflare, which passes them on without keeping a copy.
+        They travel over encrypted connections and sit in a private space no one can browse: each one can be played
+        only by the person who added it and, once given with an exercise, by the other person of that lesson link,
+        through a link that expires after an hour. A video you don&apos;t keep in Your videos is deleted when it&apos;s
+        no longer on any exercise, and you can delete any of your videos at any time. A YouTube link is only a link:
+        that video stays on YouTube.
+      </p>
+      <p>
+        Either of you can unlink at any time. That deletes the link&apos;s exercises, progress, comments and shared
+        practice minutes for both of you, and the videos that were only on those exercises.
       </p>
 
       <h2>Finding sheet music</h2>
@@ -146,10 +161,10 @@ export default function ViolinStudioPrivacy() {
         days and reply to confirm.
       </p>
       <p>
-        Deleting your account removes your email address, password or Google details, synced practice data and attached files from our
-        servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
-        member removes it. Your links with teachers and students are deleted, with their exercises, progress and
-        comments. What is already on your device stays there until you remove the app.
+        Deleting your account removes your email address, password or Google or Apple details, synced practice data,
+        attached files and your lesson videos from our servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
+        member removes it. Your links with teachers and students are deleted, with their exercises, progress,
+        comments and practice minutes. What is already on your device stays there until you remove the app.
       </p>
       <p>
         Deleting your account doesn&apos;t cancel a subscription: cancel it in your App Store or Google Play settings.
