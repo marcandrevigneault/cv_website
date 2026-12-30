@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: 'Lutrin privacy and account deletion 
 
 export default function ViolinStudioPrivacy() {
   return (
-    <Legal title="Lutrin privacy" updated="29 December 2026">
+    <Legal title="Lutrin privacy" updated="30 December 2026">
       <p>
         Lutrin (called Violin Studio until December 2026) is a music practice and band app for iPhone, iPad and Android
         made by MVX Technologies Inc. (Quebec City, Canada). This page explains what the app does with your information and how to delete your account.
@@ -103,8 +103,15 @@ export default function ViolinStudioPrivacy() {
         that video stays on YouTube.
       </p>
       <p>
-        Either of you can unlink at any time. That deletes the link&apos;s exercises, progress, comments and shared
-        practice minutes for both of you, and the videos that were only on those exercises.
+        <strong>Shared folder.</strong> A teacher and a student who linked their accounts share one folder. What either
+        of you adds to it (photos, recordings made in Lutrin or chosen from your device, PDFs and other files, or a copy
+        of one of your scores) is kept with the account id of the person who added it: files on our own server, like
+        videos, not in Supabase; a score as data in our database. Only you two can open it; nothing in it is public.
+        Each of you can delete what you added. Lutrin notes when the other person has opened an item.
+      </p>
+      <p>
+        Either of you can unlink at any time. That deletes the link&apos;s exercises, progress, comments, shared
+        practice minutes and shared folder for both of you, and the videos that were only on those exercises.
       </p>
 
       <h2>Sharing</h2>
@@ -228,10 +235,10 @@ export default function ViolinStudioPrivacy() {
       </p>
       <p>
         Deleting your account removes your email address, password or Google or Apple details, synced practice data,
-        attached files, your lesson videos, your shared links, the items you shared with people (and your changes and
+        attached files, your lesson videos, what you added to a lessons folder, your shared links, the items you shared with people (and your changes and
         marks in items others shared with you), and the music you let other players find from our servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
         member removes it. Your links with teachers and students are deleted, with their exercises, progress,
-        comments and practice minutes. What is already on your device stays there until you remove the app.
+        comments, practice minutes and shared folders. What is already on your device stays there until you remove the app.
       </p>
       <p>
         Deleting your account doesn&apos;t cancel a subscription: cancel it in your App Store or Google Play settings.
