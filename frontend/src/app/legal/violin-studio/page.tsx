@@ -124,10 +124,59 @@ export default function ViolinStudioPrivacy() {
         account deletes your shared links and their files.
       </p>
 
+      <h2>Sharing with people</h2>
+      <p>
+        You can share a score, song or piece you added with people you&apos;re linked with in Lutrin (your teacher or
+        students in Lessons, or members of your bands) or with someone you send an invitation link to. You choose
+        whether each person can edit it or only view it.
+      </p>
+      <p>
+        When you share something this way, a copy of it is stored on our servers with your account ID: the score or
+        the song, or the piece&apos;s details and its file (a PDF or picture), and who it&apos;s shared with. The people
+        you add see it under the name they know you by in Lessons or your band, and you see them the same way. We never
+        show your email address to them. If someone can edit, the changes they make, the notes they leave on bars and
+        the few words they write to you are stored with their account ID and shown to you, and you can keep or undo each
+        change. Pen marks drawn on something shared are stored with the account of the person who drew them and shown
+        to everyone it&apos;s shared with. Shared files are kept in private storage that only you and the people you
+        shared with can read.
+      </p>
+      <p>
+        An invitation link works for 30 days. Anyone who opens it can see the item&apos;s title and kind without signing
+        in, but not who sent it. Someone signed in to Lutrin who opens it sees your name and, if they accept, is added
+        with the access you chose.
+      </p>
+      <p>
+        A shared item is kept while it&apos;s shared. When you stop sharing it, it&apos;s deleted from our servers, with
+        the changes, words and marks made on it. When you remove someone, or they leave, their copy is removed from
+        their devices.
+      </p>
+
+      <h2>Players&apos; music</h2>
+      <p>
+        You can let other Lutrin players find a score, a tune or a chord chart you made in Lutrin. We then store a copy
+        of it with your account ID: its notes or chords, its title, composer or artist, level, key and tempo, the short
+        note you write for it, and the name you choose to show (for example &ldquo;Julie T.&rdquo;). Other people signed in
+        to Lutrin can find it when they search for music, play it and add their own copy to their repertoire: those copies
+        are theirs, shared under the Creative Commons Attribution licence (CC BY) with your shown name on them. We never show your email address or account to other players: results carry your shown name
+        and a code made from your account that can&apos;t be turned back into it, so players can see more of your music
+        or choose not to see it.
+      </p>
+      <p>
+        A chord chart of a song still under copyright is stored and shown without its words: only the chords and
+        sections. When players add, thank or report an item, we store that with their account ID so each person counts
+        once; makers see only the totals. Reports and their optional notes are read by Lutrin&apos;s reviewers, who
+        don&apos;t see who sent them. An item reported by three players is hidden until a reviewer looks at it.
+      </p>
+      <p>
+        Stop showing it (in Share or Settings) removes the item from searches, with its adds, thanks and reports.
+        Copies other players already added stay with them.
+      </p>
+
       <h2>Finding sheet music</h2>
       <p>
         When you search for sheet music in Repertoire, the words you type and the instrument you play are sent to our
-        server, which looks them up in IMSLP, the Internet Archive, the Mutopia Project and The Session. A search isn&apos;t linked
+        server, which looks them up in IMSLP, the Internet Archive, the Mutopia Project and The Session, and in the music
+        other Lutrin players chose to let others find (see Players&apos; music). A search isn&apos;t linked
         to you or your account. We keep each search and its results for up to six hours, so the same search is faster
         the next time, then delete them. Our hosting provider&apos;s request logs, which also contain the search, are
         deleted after a day.
@@ -179,7 +228,8 @@ export default function ViolinStudioPrivacy() {
       </p>
       <p>
         Deleting your account removes your email address, password or Google or Apple details, synced practice data,
-        attached files, your lesson videos and your shared links from our servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
+        attached files, your lesson videos, your shared links, the items you shared with people (and your changes and
+        marks in items others shared with you), and the music you let other players find from our servers. We keep no copy. You are also taken out of your bands; what you added to a band stays with it unless a
         member removes it. Your links with teachers and students are deleted, with their exercises, progress,
         comments and practice minutes. What is already on your device stays there until you remove the app.
       </p>
