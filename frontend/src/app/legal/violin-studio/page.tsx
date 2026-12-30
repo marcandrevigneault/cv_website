@@ -157,6 +157,19 @@ export default function ViolinStudioPrivacy() {
         the changes, words and marks made on it. When you remove someone, or they leave, their copy is removed from
         their devices.
       </p>
+      <p>
+        <strong>Copies.</strong> When you share something with people you know, Lutrin keeps a separate copy for each
+        teacher, band or person, with its own people, corrections, words and pen marks. If you choose With my marks,
+        the pen marks you had already made are copied into it.
+      </p>
+      <p>
+        <strong>Band songs.</strong> A band member can also share one part of a band song (its notes, chords and
+        words, or its PDF or picture), or a whole band song (its title, artist, key, tempo and length, the band&apos;s
+        recording link, its chords and lyrics, and every part&apos;s notes, chords or file), with people they know.
+        That copy is kept with the sharer&apos;s account ID, follows the band&apos;s song while it&apos;s shared, and
+        never includes band members&apos; names or who plays what. A copy is deleted when the sharer stops sharing it,
+        when the person leaves or is removed, or with either account.
+      </p>
 
       <h2>Players&apos; music</h2>
       <p>
