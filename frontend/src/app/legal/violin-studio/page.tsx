@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: 'Lutrin privacy and account deletion 
 
 export default function ViolinStudioPrivacy() {
   return (
-    <Legal title="Lutrin privacy" updated="31 December 2026">
+    <Legal title="Lutrin privacy" updated="30 December 2026">
       <p>
         Lutrin (called Violin Studio until December 2026) is a music practice and band app for iPhone, iPad and Android
         made by MVX Technologies Inc. (Quebec City, Canada). This page explains what the app does with your information and how to delete your account.
