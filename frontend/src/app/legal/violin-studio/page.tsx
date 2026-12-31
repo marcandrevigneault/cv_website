@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: 'Lutrin privacy and account deletion 
 
 export default function ViolinStudioPrivacy() {
   return (
-    <Legal title="Lutrin privacy" updated="30 December 2026">
+    <Legal title="Lutrin privacy" updated="31 December 2026">
       <p>
         Lutrin (called Violin Studio until December 2026) is a music practice and band app for iPhone, iPad and Android
         made by MVX Technologies Inc. (Quebec City, Canada). This page explains what the app does with your information and how to delete your account.
@@ -110,6 +110,10 @@ export default function ViolinStudioPrivacy() {
         song added this way holds its details, recording link, chords and lyrics and its parts, never the band&apos;s
         members or who plays what. Only you two can open it; nothing in it is public.
         Each of you can delete what you added. Lutrin notes when the other person has opened an item.
+        Either of you can make folders in it; a folder&apos;s name is kept with the account of whoever made it and is
+        seen only by the two of you. When you share a score, song or piece with your teacher or student, it also
+        appears in your lesson folder as a link to that shared item, and goes away when you stop sharing it with them;
+        no extra copy is made.
       </p>
       <p>
         Either of you can unlink at any time. That deletes the link&apos;s exercises, progress, comments, shared
