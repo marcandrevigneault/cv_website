@@ -113,7 +113,9 @@ export default function ViolinStudioPrivacy() {
         Either of you can make folders in it; a folder&apos;s name is kept with the account of whoever made it and is
         seen only by the two of you. When you share a score, song or piece with your teacher or student, it also
         appears in your lesson folder as a link to that shared item, and goes away when you stop sharing it with them;
-        no extra copy is made.
+        no extra copy is made. Either of you can also add videos to the shared folder, recorded in the app or chosen
+        from your device; like its photos and recordings, they are kept with the account id of whoever added them, seen
+        only by the two of you, and deleted with the item, when you unlink, or with either account.
       </p>
       <p>
         Either of you can unlink at any time. That deletes the link&apos;s exercises, progress, comments, shared
@@ -196,6 +198,14 @@ export default function ViolinStudioPrivacy() {
       <p>
         Stop showing it (in Share or Settings) removes the item from searches, with its adds, thanks and reports.
         Copies other players already added stay with them.
+      </p>
+      <p>
+        When you save a song&apos;s chords and lyrics that you imported (from a chord site, a paste, a file or a scan),
+        Lutrin adds its chords and section names to Lutrin&apos;s shared chord charts so other players can find them.
+        Never its words, and never your name: the chart is shown without saying who added it. We keep a record linking
+        your account to the charts you added only to count each person once and to remove that link when you delete
+        your account; a chart nobody else has added is then deleted too. You can turn this off in Settings ›
+        Players&apos; music.
       </p>
 
       <h2>Finding sheet music</h2>

@@ -14,14 +14,26 @@
 // embedding it sends no address, which is always the case inside the iPhone and iPad apps
 // (their pages come from capacitor://localhost). This page has a real address, so the player works.
 // It only accepts an 11-character video id and a start time, and keeps nothing.
+// New: the player takes YouTube's IFrame API (enablejsapi, this page's origin), and this page passes
+// its messages on, so Lutrin's small player can set the speed: down, only "listening" and a few
+// commands; up, whatever the player says about itself.
 (function(){
   var q=new URLSearchParams(location.search),id=q.get('v')||'',start=parseInt(q.get('start')||'0',10);
   if(!/^[A-Za-z0-9_-]{11}$/.test(id)){document.body.innerHTML='<p>No video.</p>';return;}
-  var src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0'+(start>0?'&start='+start:'');
+  var YT='https://www.youtube-nocookie.com';
+  var src=YT+'/embed/'+id+'?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin)+(start>0?'&start='+start:'');
   var f=document.createElement('iframe');
   f.src=src;f.title='YouTube video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
   f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
   document.body.appendChild(f);
+  var COMMANDS={setPlaybackRate:1,addEventListener:1};
+  addEventListener('message',function(e){
+    if(e.source===f.contentWindow){if(e.origin===YT&&parent!==window)parent.postMessage(e.data,'*');return;}
+    if(e.source!==parent)return;
+    var d;try{d=typeof e.data==='string'?JSON.parse(e.data):e.data;}catch(x){return;}
+    if(!d||!(d.event==='listening'||d.event==='command'&&COMMANDS[d.func]))return;
+    f.contentWindow.postMessage(JSON.stringify({event:d.event,func:d.func,args:d.args,id:d.id,channel:'widget'}),YT);
+  });
 })();
 </script>
 </body>
